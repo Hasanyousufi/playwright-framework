@@ -1,0 +1,17 @@
+node_modules/
+.npm-cache/
+
+reports/
+test-results/
+playwright-report/
+allure-results/
+allure-report/
+
+auth/storage-state.json
+
+.env
+*.log
+.DS_Store
+
+.idea/
+.vscode/
