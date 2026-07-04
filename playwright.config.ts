@@ -1,8 +1,14 @@
 import { defineConfig, devices } from '@playwright/test';
+import { defineBddConfig } from 'playwright-bdd';
 import * as path from 'path';
 import { getConfig } from './config/env.config';
 
 const env = getConfig();
+
+const bddConfig = defineBddConfig({
+  features: './features/**/*.feature',
+  steps: './step-definitions/**/*.ts',
+});
 
 export default defineConfig({
   testDir: './tests',
@@ -59,6 +65,11 @@ export default defineConfig({
     {
       name: 'webkit',
       use: { ...devices['Desktop Safari'] },
+    },
+    {
+      name: 'bdd',
+      testDir: bddConfig,
+      use: { ...devices['Desktop Chrome'] },
     },
   ],
 

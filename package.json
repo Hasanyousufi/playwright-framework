@@ -17,6 +17,7 @@
     "allure:generate": "allure generate reports/allure-results -o reports/allure-report --clean",
     "allure:open": "allure open reports/allure-report",
     "allure:serve": "allure serve reports/allure-results",
+    "test:bdd": "playwright test --project=bdd",
     "lint": "eslint . --ext .ts",
     "typecheck": "tsc --noEmit"
   },
@@ -34,7 +35,7 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "@playwright/test": "^1.59.1",
+    "@playwright/test": "^1.61.1",
     "@types/node": "^25.6.0",
     "@typescript-eslint/eslint-plugin": "^6.21.0",
     "@typescript-eslint/parser": "^6.21.0",
@@ -42,6 +43,7 @@
     "allure-playwright": "^3.7.2",
     "dotenv": "^17.4.2",
     "eslint": "^8.57.0",
+    "playwright-bdd": "^9.2.0",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
     "typescript": "^6.0.3"
