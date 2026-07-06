@@ -56,13 +56,7 @@ jobs:
           path: reports/playwright-report
           retention-days: 14
 
-      - name: Upload Allure results
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: allure-results-${{ matrix.browser }}
-          path: reports/allure-results
-          retention-days: 14
+      
 
       - name: Upload test results (traces/videos/screenshots on failure)
         if: failure()
